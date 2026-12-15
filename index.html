@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5c9a8"><title>모찌와 떠나는 일본어 14일</title>
+<style>
+:root{--cream:#fff8ed;--ink:#51443d;--peach:#f5c9a8;--pink:#f3a9a6;--mint:#b9d9c4;--yellow:#f5df91;--lav:#c9c1e8;--brown:#94745f;--shadow:0 7px 0 rgba(113,82,61,.16),0 12px 22px rgba(113,82,61,.10)}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 5%,#fff 0 3%,transparent 3.5%),linear-gradient(160deg,#fff4e8,#f7e6d9 55%,#e9eee2);font-family:system-ui,-apple-system,'Noto Sans KR',sans-serif;color:var(--ink)}button{font:inherit;border:0;cursor:pointer;color:var(--ink)}.app{max-width:760px;margin:auto;padding:18px 15px 40px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:900;font-size:14px;letter-spacing:.04em}.pill{background:#fff8;border:1px solid #fff;padding:8px 12px;border-radius:99px;font-size:12px}.hero{margin:18px 0 15px;background:var(--peach);border:3px solid #fff;border-radius:30px;padding:20px 18px;box-shadow:var(--shadow);position:relative;overflow:hidden}.hero h1{font-size:clamp(25px,6vw,36px);line-height:1.18;margin:0 0 8px}.hero p{margin:0;font-size:14px;line-height:1.6;max-width:75%}.mascot{position:absolute;right:15px;bottom:12px;width:92px;height:86px;background:#fff2d8;border-radius:48% 48% 42% 42%;box-shadow:inset -7px -8px 0 #e7c79d,0 6px 0 #c99d78;transform:rotate(5deg)}.mascot:before,.mascot:after{content:'';position:absolute;top:35px;width:7px;height:9px;background:#5e4b43;border-radius:50%}.mascot:before{left:27px}.mascot:after{right:27px}.cheek{position:absolute;top:49px;width:14px;height:8px;background:#efa6a0;border-radius:50%}.cheek.l{left:15px}.cheek.r{right:15px}.smile{position:absolute;left:42px;top:49px;width:10px;height:7px;border-bottom:2px solid #72534a;border-radius:50%}.stats{display:flex;gap:9px;margin:12px 0}.stat{flex:1;background:#fff9;border:2px solid #fff;border-radius:18px;padding:10px;text-align:center;box-shadow:0 4px 0 #e6d5c4}.stat b{display:block;font-size:20px}.stat span{font-size:11px;color:#806e61}.progress{height:9px;background:#ead9ca;border-radius:20px;overflow:hidden;margin:10px 2px 17px}.progress>div{height:100%;background:#8bbda0;border-radius:20px;width:0;transition:.25s}.section-title{font-size:17px;font-weight:900;margin:18px 2px 10px}.days{display:grid;grid-template-columns:repeat(7,1fr);gap:7px}.day{background:#fff9;border:2px solid #fff;border-radius:14px;padding:9px 2px;box-shadow:0 3px 0 #e4d5c7;font-size:12px;font-weight:800}.day small{display:block;font-size:10px;font-weight:500;color:#88766a;margin-top:3px}.day.active{background:var(--yellow);transform:translateY(-2px);box-shadow:0 5px 0 #d2b96e}.day.done{background:#d8eadc}.lesson{margin-top:17px;background:#fffaf3;border:3px solid #fff;border-radius:25px;padding:17px;box-shadow:var(--shadow)}.lesson-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.lesson h2{font-size:22px;margin:0 0 4px}.lesson .sub{font-size:12px;color:#89776b}.tag{background:var(--mint);padding:7px 10px;border-radius:99px;font-size:11px;font-weight:800;white-space:nowrap}.goal{background:#f8eee2;border-radius:14px;padding:10px 12px;font-size:13px;margin:13px 0}.phrase{background:#fff;border:2px solid #f1e4d6;border-radius:17px;padding:13px;margin:10px 0}.jp{font-size:22px;font-weight:800;letter-spacing:.02em}.romaji{font-size:12px;color:#9a7764;margin:3px 0 5px}.ko{font-size:14px;font-weight:650}.phrase-actions{display:flex;gap:7px;margin-top:10px;flex-wrap:wrap}.mini{background:#f6e6d8;border-radius:99px;padding:7px 11px;font-size:12px;font-weight:750}.mini.play{background:#d8eadc}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:13px 0}.action{background:#e9dff8;border-radius:14px;padding:11px 13px;font-weight:850;font-size:13px;box-shadow:0 4px 0 #c8bce0}.action.primary{background:#f3b9ae;box-shadow:0 4px 0 #d88f87}.action.green{background:#cce4d2;box-shadow:0 4px 0 #a5c6ae}.note{font-size:12px;line-height:1.65;color:#826f62;background:#f9f0e7;padding:12px;border-radius:14px;margin-top:13px}.footer{text-align:center;font-size:11px;color:#927f72;margin:22px 0}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#51443d;color:white;padding:10px 16px;border-radius:99px;font-size:12px;opacity:0;pointer-events:none;transition:.2s}.toast.show{opacity:1}
+/* Mobile-first refinements */
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid #8b9fca;outline-offset:2px}
+@media(max-width:600px){
+  body{background:linear-gradient(160deg,#fff4e8,#f7e6d9 55%,#e9eee2)}
+  .app{width:100%;max-width:520px;padding: max(12px,env(safe-area-inset-top)) 12px calc(28px + env(safe-area-inset-bottom))}
+  .top{gap:7px;align-items:center}
+  .brand{font-size:11px;letter-spacing:.02em}
+  .pill{font-size:10px;padding:7px 9px;white-space:nowrap}
+  .hero{margin:13px 0 12px;padding:18px 15px;border-radius:24px;min-height:142px}
+  .hero h1{font-size:27px;max-width:72%}
+  .hero p{font-size:12px;line-height:1.55;max-width:70%}
+  .mascot{right:12px;bottom:13px;width:76px;height:72px}
+  .stats{gap:6px;margin:10px 0}
+  .stat{padding:9px 4px;border-radius:14px}
+  .stat b{font-size:18px}
+  .stat span{font-size:10px}
+  .section-title{font-size:15px;margin:16px 2px 9px}
+  .days{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+  .day{min-height:53px;padding:8px 3px;border-radius:13px;font-size:12px}
+  .day small{font-size:10px}
+  .lesson{margin-top:14px;padding:13px 11px;border-radius:21px}
+  .lesson-head{align-items:center}
+  .lesson h2{font-size:19px}
+  .lesson .sub{font-size:11px}
+  .tag{font-size:10px;padding:7px 9px}
+  .goal{font-size:12px;line-height:1.55;padding:10px;margin:11px 0}
+  .phrase{padding:12px 11px;margin:9px 0;border-radius:15px}
+  .jp{font-size:21px;line-height:1.5;overflow-wrap:anywhere}
+  .romaji{font-size:11px;line-height:1.5}
+  .ko{font-size:13px;line-height:1.55}
+  .phrase-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .mini{min-height:42px;padding:8px 4px;font-size:11px;white-space:normal}
+  .toolbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+  .action{min-height:46px;padding:10px 8px;font-size:12px;border-radius:13px}
+  .action.primary{grid-column:1/-1}
+  .note{font-size:11px;line-height:1.7;padding:11px}
+  .footer{font-size:10px;line-height:1.6;margin:18px 8px}
+}
+@media(max-width:360px){
+  .app{padding-left:9px;padding-right:9px}
+  .hero h1{font-size:24px}
+  .mascot{width:66px;height:64px}
+  .jp{font-size:19px}
+  .phrase-actions{grid-template-columns:1fr 1fr}
+  .phrase-actions .mini:last-child{grid-column:1/-1}
+  .day{font-size:11px}
+}
+
+</style></head>
+<body><main class="app">
+<div class="top"><div class="brand">🍡 MOCHI JAPANESE CLUB</div><div class="pill">✈️ 출국까지 D-14 챌린지</div></div>
+<section class="hero"><h1>모찌와 떠나는<br>일본어 14일</h1><p>하루 10분, 꼭 필요한 말부터 차근차근! 듣고, 따라 말하고, 다시 반복해 봐요.</p><div class="mascot"><i class="cheek l"></i><i class="cheek r"></i><i class="smile"></i></div></section>
+<div class="stats"><div class="stat"><b id="doneCount">0/14</b><span>완료한 학습</span></div><div class="stat"><b id="phraseCount">0</b><span>오늘의 문장</span></div><div class="stat"><b id="streak">🌱</b><span>여행 준비 중</span></div></div>
+<div class="progress"><div id="bar"></div></div>
+<div class="section-title">🗓️ 오늘의 학습일을 골라요</div><div class="days" id="days"></div>
+<section class="lesson"><div class="lesson-head"><div><h2 id="lessonTitle"></h2><div class="sub" id="lessonSub"></div></div><div class="tag" id="lessonTag"></div></div><div class="goal" id="goal"></div><div id="phrases"></div>
+<div class="toolbar"><button class="action primary" onclick="playAll()">🔁 문장 전체 반복</button><button class="action" onclick="stopSpeech()">■ 멈추기</button><button class="action green" onclick="completeDay()">✓ 오늘 학습 완료</button></div>
+<div class="note">💡 <b>말하기 팁</b><br>① 🔊 듣기 버튼으로 일본어 발음을 들어요.<br>② 일본어 문장을 보며 소리 내어 3번 따라 말해요.<br>③ 한국어 뜻만 보고 일본어를 떠올려 말해 보세요.<br>※ 발음 듣기는 기기의 일본어 음성 지원 여부에 따라 달라질 수 있어요.</div>
+</section><div class="footer">작은 한마디가 여행을 더 즐겁게 만들어요. あせらず、ゆっくり！</div></main><div class="toast" id="toast"></div>
+<script>
+const lessons=[
+['인사와 기본 표현','여행 어디서나','기본','처음 만나는 사람에게 건네는 인사와 감사 표현을 익혀요.',[
+['こんにちは','Konnichiwa','안녕하세요.'],['ありがとうございます','Arigatou gozaimasu','감사합니다.'],['すみません','Sumimasen','실례합니다 / 저기요 / 죄송합니다.'],['お願いします','Onegaishimasu','부탁합니다.'],['はい / いいえ','Hai / Iie','네 / 아니요.'],['日本語があまり話せません','Nihongo ga amari hanasemasen','일본어를 많이 못합니다.']]],
+['공항 도착','공항·입국','공항', '입국 심사와 수하물 찾기에서 자주 쓰는 표현이에요.',[
+['観光です','Kankou desu','관광하러 왔습니다.'],['5日間滞在します','Itsuka-kan taizai shimasu','5일 동안 머뭅니다.'],['ここに書けばいいですか','Koko ni kakeba ii desu ka','여기에 쓰면 되나요?'],['荷物はどこで受け取れますか','Nimotsu wa doko de uketoremasu ka','짐은 어디에서 찾을 수 있나요?'],['税関はどこですか','Zeikan wa doko desu ka','세관은 어디인가요?'],['出口はどこですか','Deguchi wa doko desu ka','출구는 어디인가요?']]],
+['교통 이용하기','전철·버스·택시','교통', '표를 사고 목적지로 이동할 때 필요한 문장이에요.',[
+['駅はどこですか','Eki wa doko desu ka','역은 어디인가요?'],['〇〇までお願いします','〇〇 made onegaishimasu','〇〇까지 부탁합니다.'],['この電車は〇〇に行きますか','Kono densha wa 〇〇 ni ikimasu ka','이 전철은 〇〇에 가나요?'],['切符を一枚ください','Kippu o ichimai kudasai','표 한 장 주세요.'],['何番線ですか','Nan-bansen desu ka','몇 번 승강장인가요?'],['ここで降ります','Koko de orimasu','여기서 내립니다.']]],
+['길 찾기','길 안내·위치','교통', '길을 묻고 안내를 이해하는 데 필요한 표현을 연습해요.',[
+['〇〇へはどう行けばいいですか','〇〇 e wa dou ikeba ii desu ka','〇〇에는 어떻게 가면 되나요?'],['歩いて行けますか','Aruite ikemasu ka','걸어서 갈 수 있나요?'],['右ですか、左ですか','Migi desu ka, hidari desu ka','오른쪽인가요, 왼쪽인가요?'],['この近くにコンビニはありますか','Kono chikaku ni konbini wa arimasu ka','이 근처에 편의점이 있나요?'],['地図を見せてもいいですか','Chizu o misete mo ii desu ka','지도를 보여드려도 될까요?'],['ここに行きたいです','Koko ni ikitai desu','여기에 가고 싶어요.']]],
+['식당에서 주문하기','식당·주문','식당', '자리에 앉고 메뉴를 주문하는 표현을 익혀요.',[
+['二人です','Futari desu','두 명입니다.'],[' 메뉴をください','Menyuu o kudasai','메뉴 주세요.'],['これを一つください','Kore o hitotsu kudasai','이것 하나 주세요.'],['おすすめは何ですか','Osusume wa nan desu ka','추천 메뉴는 무엇인가요?'],['水をお願いします','Mizu o onegaishimasu','물 부탁합니다.'],['注文をお願いします','Chuumon o onegaishimasu','주문할게요.']]],
+['식사 중·계산','식당·결제','식당', '추가 요청과 계산할 때 쓰는 문장이에요.',[
+['これは何ですか','Kore wa nan desu ka','이것은 무엇인가요?'],['辛くしないでください','Karakushinaide kudasai','맵지 않게 해 주세요.'],['持ち帰りできますか','Mochikaeri dekimasu ka','포장할 수 있나요?'],['お会計をお願いします','Okaikei o onegaishimasu','계산해 주세요.'],['別々に払えますか','Betsubetsu ni haraemasu ka','따로 계산할 수 있나요?'],['ごちそうさまでした','Gochisousama deshita','잘 먹었습니다.']]],
+['숙소 체크인','호텔·체크인','숙소', '예약 확인과 체크인에 필요한 표현을 연습해요.',[
+['予約しています','Yoyaku shite imasu','예약했습니다.'],['チェックインをお願いします','Chekkuin o onegaishimasu','체크인 부탁합니다.'],['名前は〇〇です','Namae wa 〇〇 desu','이름은 〇〇입니다.'],['パスポートです','Pasupooto desu','여권입니다.'],['朝食は何時ですか','Choushoku wa nanji desu ka','아침 식사는 몇 시인가요?'],['Wi-Fiのパスワードは何ですか','Wi-Fi no pasuwaado wa nan desu ka','와이파이 비밀번호가 무엇인가요?']]],
+['숙소에서 요청하기','호텔·문제 해결','숙소', '필요한 물건을 요청하거나 불편을 설명해요.',[
+['タオルをもう一枚ください','Taoru o mou ichimai kudasai','수건 한 장 더 주세요.'],['部屋の鍵をなくしました','Heya no kagi o nakushimashita','방 열쇠를 잃어버렸어요.'],['エアコンがつきません','Eakon ga tsukimasen','에어컨이 켜지지 않아요.'],['荷物を預かってもらえますか','Nimotsu o azukatte moraemasu ka','짐을 맡아 주실 수 있나요?'],['チェックアウトは何時ですか','Chekkuauto wa nanji desu ka','체크아웃은 몇 시인가요?'],['ありがとうございます、助かりました','Arigatou gozaimasu, tasukarimashita','감사합니다. 덕분에 해결됐어요.']]],
+['쇼핑하기','가게·가격','쇼핑', '가격과 크기, 재고를 물어보고 구매해요.',[
+['これはいくらですか','Kore wa ikura desu ka','이것은 얼마인가요?'],['これを見せてください','Kore o misete kudasai','이것을 보여 주세요.'],['試着してもいいですか','Shichaku shite mo ii desu ka','입어 봐도 될까요?'],['もう少し小さいサイズはありますか','Mou sukoshi chiisai saizu wa arimasu ka','조금 더 작은 사이즈가 있나요?'],['これをください','Kore o kudasai','이것으로 주세요.'],['袋をお願いします','Fukuro o onegaishimasu','봉투 주세요.']]],
+['편의점·카페','편의점·카페','생활', '간단한 먹거리와 음료를 주문하는 표현이에요.',[
+['温めてください','Atatamete kudasai','데워 주세요.'],['お箸をください','Ohashi o kudasai','젓가락 주세요.'],['袋は要りません','Fukuro wa irimasen','봉투는 필요 없어요.'],['店内で食べます','Tennai de tabemasu','매장에서 먹겠습니다.'],['持ち帰りでお願いします','Mochikaeri de onegaishimasu','포장해 주세요.'],['アイスコーヒーをください','Aisu koohii o kudasai','아이스커피 주세요.']]],
+['도움·긴급 상황','분실·도움 요청','안전', '곤란한 상황에서 도움을 요청하는 문장을 익혀요.',[
+['手伝ってください','Tetsudatte kudasai','도와주세요.'],['道に迷いました','Michi ni mayoimashita','길을 잃었어요.'],['財布をなくしました','Saifu o nakushimashita','지갑을 잃어버렸어요.'],['警察を呼んでください','Keisatsu o yonde kudasai','경찰을 불러 주세요.'],['病院はどこですか','Byouin wa doko desu ka','병원은 어디인가요?'],['韓国語が話せる人はいますか','Kankokugo ga hanaseru hito wa imasu ka','한국어를 할 수 있는 분이 있나요?']]],
+['여행 중 대화','사진·추천·소통','회화', '사진을 부탁하거나 현지 추천을 받을 때 사용해요.',[
+['写真を撮ってもらえますか','Shashin o totte moraemasu ka','사진을 찍어 주실 수 있나요?'],['写真を撮ってもいいですか','Shashin o totte mo ii desu ka','사진을 찍어도 될까요?'],['おすすめの場所はありますか','Osusume no basho wa arimasu ka','추천하는 장소가 있나요?'],['とてもきれいですね','Totemo kirei desu ne','정말 예쁘네요.'],['おいしいです','Oishii desu','맛있어요.'],['楽しかったです','Tanoshikatta desu','즐거웠어요.']]],
+['출국·귀국 준비','공항·출국','공항', '공항에서 탑승구와 수하물 관련 표현을 복습해요.',[
+['搭乗口はどこですか','Toujouguchi wa doko desu ka','탑승구는 어디인가요?'],['何時に搭乗しますか','Nanji ni toujou shimasu ka','몇 시에 탑승하나요?'],['この荷物を預けたいです','Kono nimotsu o azuketai desu','이 짐을 부치고 싶습니다.'],['窓側の席をお願いします','Madogawa no seki o onegaishimasu','창가 좌석으로 부탁합니다.'],['乗り継ぎがあります','Noritsugi ga arimasu','환승이 있습니다.'],['ありがとうございました','Arigatou gozaimashita','감사했습니다.']]],
+['실전 종합 복습','상황별 미션','복습', '여행에서 가장 자주 쓸 문장을 섞어서 말해 봐요.',[
+['すみません、駅はどこですか','Sumimasen, eki wa doko desu ka','실례합니다, 역은 어디인가요?'],['これを一つください','Kore o hitotsu kudasai','이것 하나 주세요.'],['お会計をお願いします','Okaikei o onegaishimasu','계산해 주세요.'],['予約しています。名前は〇〇です','Yoyaku shite imasu. Namae wa 〇〇 desu','예약했습니다. 이름은 〇〇입니다.'],['もう一度お願いします','Mou ichido onegaishimasu','한 번 더 부탁합니다.'],['ゆっくり話してください','Yukkuri hanashite kudasai','천천히 말씀해 주세요.']]]
+];
+let current=0,repeatTimers=[];const $=id=>document.getElementById(id);let completed=JSON.parse(localStorage.getItem('mochi_jp_done')||'[]');
+function render(){let d=lessons[current];$('lessonTitle').textContent=`DAY ${current+1}. ${d[0]}`;$('lessonSub').textContent=d[1];$('lessonTag').textContent=d[2];$('goal').textContent='🎯 오늘의 목표: '+d[3];$('phraseCount').textContent=d[4].length;$('phrases').innerHTML=d[4].map((p,i)=>`<article class="phrase"><div class="jp" lang="ja">${p[0]}</div><div class="romaji">${p[1]}</div><div class="ko">${p[2]}</div><div class="phrase-actions"><button class="mini play" onclick="speak(${i})">🔊 듣기</button><button class="mini" onclick="repeatOne(${i})">🔁 3번 반복</button><button class="mini" onclick="reveal(${i},this)">🙈 뜻 가리기</button></div></article>`).join('');$('days').innerHTML=lessons.map((x,i)=>`<button class="day ${i===current?'active':''} ${completed.includes(i)?'done':''}" onclick="selectDay(${i})">${i+1}일<small>${completed.includes(i)?'완료 ✓':x[2]}</small></button>`).join('');$('doneCount').textContent=completed.length+'/14';$('bar').style.width=(completed.length/14*100)+'%';$('streak').textContent=completed.length===14?'🏆':completed.length>=7?'⭐':'🌱'}
+function selectDay(i){stopSpeech();current=i;render();window.scrollTo({top:0,behavior:'smooth'})}
+function speak(i){const p=lessons[current][4][i];if(!('speechSynthesis'in window)){toast('이 브라우저는 음성 읽기를 지원하지 않아요.');return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(p[0].replace(/〇〇/g,'まるまる'));u.lang='ja-JP';u.rate=.82;speechSynthesis.speak(u)}
+function stopSpeech(){if('speechSynthesis'in window)speechSynthesis.cancel();repeatTimers.forEach(clearTimeout);repeatTimers=[]}
+function repeatOne(i){stopSpeech();for(let n=0;n<3;n++)repeatTimers.push(setTimeout(()=>{let u=new SpeechSynthesisUtterance(lessons[current][4][i][0].replace(/〇〇/g,'まるまる'));u.lang='ja-JP';u.rate=.8;speechSynthesis.speak(u)},n*2600))}
+function playAll(){stopSpeech();let arr=lessons[current][4];arr.forEach((p,i)=>repeatTimers.push(setTimeout(()=>{let u=new SpeechSynthesisUtterance(p[0].replace(/〇〇/g,'まるまる'));u.lang='ja-JP';u.rate=.82;speechSynthesis.speak(u)},i*3200)))}
+function reveal(i,b){let el=b.closest('.phrase').querySelector('.ko');if(el.style.visibility==='hidden'){el.style.visibility='visible';b.textContent='🙈 뜻 가리기'}else{el.style.visibility='hidden';b.textContent='👀 뜻 보기'}}
+function completeDay(){if(!completed.includes(current)){completed.push(current);localStorage.setItem('mochi_jp_done',JSON.stringify(completed));render();toast('오늘의 학습을 완료했어요! 🍡')}else toast('이미 완료한 학습이에요. 복습도 해보세요!')}
+function toast(t){$('toast').textContent=t;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),1800)}
+render();
+</script></body></html>
